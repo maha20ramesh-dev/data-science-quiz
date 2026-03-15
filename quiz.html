@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Foundations of Data Science Quiz</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- Start Screen -->
+<div class="start-screen" id="startScreen">
+  <h1>QUIZ ON FOUNDATIONS OF DATA SCIENCE</h1>
+
+<input type="text" id="username" placeholder="Enter your name">
+
+<br><br>
+
+<button onclick="startQuiz()">Start Quiz</button>
+
+<br><br>
+
+<button onclick="showReport()">View Result Report</button>
+
+  <button onclick="startQuiz()">Start Quiz</button>
+</div>
+
+<!-- Quiz Container -->
+<div class="quiz-container" id="quizContainer" style="display:none">
+
+<h2 id="question"></h2>
+
+<div class="options">
+<label><input type="radio" name="option" value="0"><span id="opt0"></span></label>
+<label><input type="radio" name="option" value="1"><span id="opt1"></span></label>
+<label><input type="radio" name="option" value="2"><span id="opt2"></span></label>
+<label><input type="radio" name="option" value="3"><span id="opt3"></span></label>
+</div>
+
+<p id="warning" style="color:red; font-size:14px;"></p>
+<button onclick="nextQuestion()">Next</button>
+
+</div>
+
+<!-- Result Screen -->
+<div class="result-screen" id="resultScreen" style="display:none">
+<h2 id="scoreText"></h2>
+</div>
+
+<div id="reportScreen" style="display:none">
+
+<h2>Quiz Result Report</h2>
+
+<table border="1" width="100%">
+<thead>
+<tr>
+<th>Name</th>
+<th>Score</th>
+</tr>
+</thead>
+
+<tbody id="reportTable">
+</tbody>
+
+</table>
+
+<br>
+<button onclick="location.reload()">Back</button>
+
+</div>
+<script src="script.js"></script>
+
+</body>
+</html>
